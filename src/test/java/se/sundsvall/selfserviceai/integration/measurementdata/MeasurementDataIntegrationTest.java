@@ -33,7 +33,7 @@ class MeasurementDataIntegrationTest {
 	private static final String PARTY_ID = "partyId";
 	private static final String FACILITY_ID_1 = "facilityId1";
 	private static final String FACILITY_ID_2 = "facilityId2";
-	private static final String FROM_DATE = LocalDate.now().minusMonths(12).atStartOfDay(ZoneId.systemDefault()).toOffsetDateTime().format(DateTimeFormatter.ISO_DATE_TIME);
+	private static final String FROM_DATE = LocalDate.now().withDayOfMonth(1).minusMonths(13).atStartOfDay(ZoneId.systemDefault()).toOffsetDateTime().format(DateTimeFormatter.ISO_DATE_TIME);
 	private static final String TO_DATE = LocalDate.now().plusDays(1).atStartOfDay(ZoneId.systemDefault()).toOffsetDateTime().format(DateTimeFormatter.ISO_DATE_TIME);
 
 	@Mock
