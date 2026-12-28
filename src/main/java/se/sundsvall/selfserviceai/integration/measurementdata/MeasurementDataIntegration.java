@@ -62,7 +62,7 @@ public class MeasurementDataIntegration {
 			return measurementDataClient.getMeasurementData(
 				municipalityId,
 				MONTH,
-				now(systemDefault()).minusMonths(12).atStartOfDay(systemDefault()).toOffsetDateTime().format(ISO_DATE_TIME), // Fetch data from 12 month back
+				now(systemDefault()).withDayOfMonth(1).minusMonths(13).atStartOfDay(systemDefault()).toOffsetDateTime().format(ISO_DATE_TIME), // Fetch data from 13 month back
 				now(systemDefault()).plusDays(1).atStartOfDay(systemDefault()).toOffsetDateTime().format(ISO_DATE_TIME), // Fetch data to midnight of today
 				partyId,
 				category,

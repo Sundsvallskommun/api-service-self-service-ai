@@ -31,7 +31,7 @@ class InvoicesIntegrationTest {
 	private static final List<String> PARTY_IDS = List.of(PARTY_ID);
 	private static final List<String> ORGANIZATION_NUMBERS = List.of("5564786647", "5565027223");
 	private static final String PERIOD_TO = LocalDate.now().format(DateTimeFormatter.ISO_LOCAL_DATE);
-	private static final String PERIOD_FROM = LocalDate.now().withDayOfMonth(1).minusMonths(6).format(DateTimeFormatter.ISO_LOCAL_DATE);
+	private static final String PERIOD_FROM = LocalDate.now().withDayOfMonth(1).minusMonths(13).format(DateTimeFormatter.ISO_LOCAL_DATE);
 
 	@Mock
 	private InvoicesClient clientMock;

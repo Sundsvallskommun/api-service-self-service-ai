@@ -23,7 +23,7 @@ public class InvoicesIntegration {
 	}
 
 	public List<CustomerInvoice> getInvoices(final String municipalityId, final String partyId) {
-		final var periodFrom = LocalDate.now(systemDefault()).withDayOfMonth(1).minusMonths(6); // First day of previous 6:th month
+		final var periodFrom = LocalDate.now(systemDefault()).withDayOfMonth(1).minusMonths(13); // First day of the previous month last year
 		final var periodTo = LocalDate.now(systemDefault()); // Todays date
 
 		return getInvoices(municipalityId, partyId, periodFrom, periodTo, 1, new ArrayList<>());
